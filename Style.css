@@ -1,0 +1,15 @@
+style>
+  .button-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    text-decoration: none; /* Removes the default link underline */
+    border-radius: 5px;
+    font-family: italic;
+  }
+
+  .button-link:hover {
+    background-color: #7346a3; /* Darkens slightly when hovered */
+  }
+</style>
